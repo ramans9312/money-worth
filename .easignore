@@ -1,0 +1,38 @@
+# Managed Android build inputs; generated native folders are rebuilt by Expo.
+node_modules/
+.expo/
+android/
+ios/
+builds/
+dist/
+dist-android-check/
+web-build/
+.git/
+.codex-attachments/
+.codex-remote-attachments/
+.env
+.env.*
+*.log
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Fail closed: no bank connection input or signing material is ever uploaded.
+# Cloud builds therefore always use the empty public credential stub.
+credentials.json
+credentials/
+embedded.ts
+connection*.json
+*jwks*.json
+google-services.json
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.apk
+*.aab
+moneyworth-*backup*.json
